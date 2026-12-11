@@ -545,23 +545,37 @@ a:focus-visible {
   border-radius: 8px;
   border: 1px solid var(--border);
   margin-block-end: 1rem;
+  cursor: zoom-in;
+  transition: border-color 0.15s ease;
+}
+
+.proj-modal-img:hover {
+  border-color: var(--purple);
 }
 
 .proj-modal-summary {
-  margin: 0 0 0.85rem;
+  margin: 0 0 1.15rem;
   font-size: 0.94rem;
   color: var(--text);
 }
 
-.proj-modal-list {
-  margin: 0 0 1.25rem;
-  padding-inline-start: 1.2rem;
-  font-size: 0.89rem;
-  color: var(--muted);
+.proj-modal-sections {
+  display: grid;
+  gap: 0.95rem;
+  margin-block-end: 1.25rem;
 }
 
-.proj-modal-list li + li {
-  margin-block-start: 0.35rem;
+.proj-modal-section h4 {
+  margin: 0 0 0.2rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--purple);
+}
+
+.proj-modal-section p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--muted);
 }
 
 .proj-modal-links {

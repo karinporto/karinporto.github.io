@@ -173,83 +173,30 @@
           <article class="work-item">
             <img
               class="work-thumb"
-              src="./assets/api-report.png"
-              alt="Serenity API test report showing test outcomes"
+              src="./assets/qase-report.png"
+              alt="Qase.io test run report showing passed test cases"
               loading="lazy"
             />
-            <button class="work-trigger" type="button" data-project="api">
-              API Testing — JSONPlaceholder &amp; Fake Store
+            <button class="work-trigger" type="button" data-project="alterra">
+              Alterra Academy — QA Training Assignments
             </button>
             <p>
-              Automated REST API suites validating status codes, payloads, and
-              endpoint behavior with Postman and REST Assured.
-            </p>
-            <div class="work-meta">
-              <a
-                href="https://github.com/alqorinfa/JSON_Place_Holder-API_Testing"
-                target="_blank"
-                rel="noopener noreferrer"
-                >JSONPlaceholder</a
-              >
-              <a
-                href="https://github.com/alqorinfa/Fake_Store-API_Testing"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Fake Store</a
-              >
-            </div>
-          </article>
-
-          <article class="work-item">
-            <img
-              class="work-thumb"
-              src="./assets/web-report.png"
-              alt="Selenium WebDriver test results summary"
-              loading="lazy"
-            />
-            <button class="work-trigger" type="button" data-project="web">
-              Website UI Testing — Saucedemo &amp; Sepulsa
-            </button>
-            <p>
-              Automated browser UI tests in Selenium WebDriver (Java) covering
-              authentication, cart state, and user flows.
+              Collection of Quality Engineer trainee assignments covering test
+              scenarios &amp; Qase.io reports, REST API testing, and Selenium web
+              UI automation.
             </p>
             <div class="work-meta">
               <a
                 href="https://github.com/alqorinfa/Saucedemo-Web_UI_Testing"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Saucedemo</a
+                >Web UI</a
               >
               <a
-                href="https://github.com/alqorinfa/sepulsa-Web_UI_Testing"
+                href="https://github.com/alqorinfa/JSON_Place_Holder-API_Testing"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Sepulsa</a
-              >
-            </div>
-          </article>
-
-          <article class="work-item">
-            <img
-              class="work-thumb"
-              src="./assets/qase-report.png"
-              alt="Qase.io test run report showing passed test cases"
-              loading="lazy"
-            />
-            <button class="work-trigger" type="button" data-project="docs">
-              Test Scenarios &amp; Qase.io Reports
-            </button>
-            <p>
-              Detailed test scenarios, step-by-step test cases, and Qase.io run
-              reports for ojek online, GitHub, and POS web flows.
-            </p>
-            <div class="work-meta">
-              <a
-                href="https://docs.google.com/spreadsheets/d/1OFB6nk3ArovmQEspO62PQtmGOVO36ymm5yt4-YTgDO0/edit#gid=0"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Spreadsheet</a
+                >API</a
               >
               <a
                 href="https://drive.google.com/file/d/1pt0-cXXmHlYRNzw9zf_-Fn3-LGCFPP_b/view?usp=sharing"
@@ -460,7 +407,7 @@
         <div class="proj-modal-tags" id="proj-modal-tags"></div>
         <img class="proj-modal-img" id="proj-modal-img" src="" alt="" />
         <p class="proj-modal-summary" id="proj-modal-summary"></p>
-        <ul class="proj-modal-list" id="proj-modal-list"></ul>
+        <div class="proj-modal-sections" id="proj-modal-sections"></div>
         <div class="proj-modal-links" id="proj-modal-links"></div>
       </div>
     </dialog>
@@ -500,11 +447,23 @@
           alt: 'AI Assistant QA Evaluation Summary Dashboard',
           summary:
             'Quality evaluation and regression testing for a location-aware AI travel assistant, focusing on answer accuracy, multi-turn conversation memory, GPS distance constraints, and guardrail handling.',
-          points: [
-            'Test Scope & Edge Cases: Evaluated 1,000+ AI travel assistant questions across 24 categories, covering follow-up chat memory, nearby GPS accuracy, outdated venue details, and off-topic guardrails.',
-            'Workflow Optimization (4 Days to 1–2 Hours): Originally ran tests via Android ADB with manual screenshots and grading, taking ~4 days per cycle. Shifted to direct API testing with AI-assisted pre-grading, cutting full test runs down to 1–2 hours.',
-            'Client Alignment on Reporting: Coordinated with the client to update the reporting template—agreeing to log direct API responses instead of mobile UI screenshots in the evidence column.',
-            'Human Audit & Developer Sync: Manually reviewed flagged Pass, Partial Pass, and Fail results to ensure accuracy, then worked directly with developers to review error logs and verify bug fixes.'
+          sections: [
+            {
+              heading: 'Test Scope & Edge Cases',
+              text: 'Evaluated 1,000+ AI travel assistant questions across 24 categories, covering follow-up chat memory, nearby GPS accuracy, outdated venue details, and off-topic guardrails.'
+            },
+            {
+              heading: 'Workflow Optimization (4 Days to 1–2 Hours)',
+              text: 'Originally ran tests via Android ADB with manual screenshots and grading, taking ~4 days per cycle. Shifted to direct API testing with AI-assisted pre-grading, cutting full test runs down to 1–2 hours.'
+            },
+            {
+              heading: 'Client Alignment on Reporting',
+              text: 'Coordinated with the client to update the reporting template—agreeing to log direct API responses instead of mobile UI screenshots in the evidence column.'
+            },
+            {
+              heading: 'Human Audit & Developer Sync',
+              text: 'Manually reviewed flagged Pass, Partial Pass, and Fail results to ensure accuracy, then worked directly with developers to review error logs and verify bug fixes.'
+            }
           ],
           links: [
             {
@@ -520,10 +479,19 @@
           alt: 'BlueHarvest App Capstone Project slide',
           summary:
             'Cross-functional MSIB capstone project where my QA team tested the BlueHarvest API, web portal, and mobile application end to end.',
-          points: [
-            'Designed and executed test scenarios and test cases across API, web, and mobile platforms.',
-            'Tracked testing tasks and defect lifecycle within an agile team using Jira.',
-            'Compiled test execution evidence and final QA presentation for stakeholders.'
+          sections: [
+            {
+              heading: 'Cross-Platform Coverage',
+              text: 'Designed and executed test scenarios and test cases across the BlueHarvest REST API, web dashboard, and mobile application.'
+            },
+            {
+              heading: 'Agile Defect Tracking',
+              text: 'Managed testing tasks and tracked bug resolution lifecycles with developers using Jira.'
+            },
+            {
+              heading: 'Test Evidence & Presentation',
+              text: 'Compiled execution evidence and presented final QA outcomes to mentors and stakeholders.'
+            }
           ],
           links: [
             { label: 'GitHub Repository', url: 'https://github.com/blueharvest-alterra/Quality-Engginer' },
@@ -537,10 +505,19 @@
           alt: 'Mini Project Quality Engineer cover',
           summary:
             'Individual 2-week sprint project building an end-to-end automated and manual testing suite across API, web, and mobile applications.',
-          points: [
-            'API Testing: 90% success rate (28 test cases passed, 3 failed on invalid email registration, invalid email login, and order creation without quantity).',
-            'Web Testing: 87% success rate (10 test cases passed, 2 failed on create book and edit book with invalid year).',
-            'Mobile Testing: Executed Android flow verification and documented test cases in Google Sheets.'
+          sections: [
+            {
+              heading: 'API Testing (90% Pass Rate)',
+              text: '28 test cases passed and 3 failed on invalid email registration, invalid email login, and order creation without quantity.'
+            },
+            {
+              heading: 'Web Testing (87% Pass Rate)',
+              text: '10 test cases passed and 2 failed on create book and edit book with invalid year inputs.'
+            },
+            {
+              heading: 'Mobile Testing & Documentation',
+              text: 'Executed Android flow verification and documented all API, web, and mobile test cases in Google Sheets.'
+            }
           ],
           links: [
             { label: 'GitHub Repository', url: 'https://github.com/alqorinfa/mini-project-fadillah' },
@@ -550,57 +527,37 @@
             { label: 'Documentation', url: 'https://drive.google.com/file/d/1q-oOpuxr4vizzulN8u6a5ajX7mHLXjma/view?usp=sharing' }
           ]
         },
-        api: {
-          title: 'API Testing — JSONPlaceholder & Fake Store',
-          tags: ['Postman', 'REST Assured', 'API Testing'],
-          img: './assets/api-report.png',
-          alt: 'Serenity API test report showing test outcomes',
-          summary:
-            'Automated REST API test suites verifying response status codes, payload schemas, and positive/negative request flows.',
-          points: [
-            'JSONPlaceholder API: Validated CRUD endpoints and generated Serenity test reports.',
-            'Fake Store API: Verified product, cart, and authentication endpoints against API documentation.'
-          ],
-          links: [
-            { label: 'JSONPlaceholder Repo', url: 'https://github.com/alqorinfa/JSON_Place_Holder-API_Testing' },
-            { label: 'Fake Store Repo', url: 'https://github.com/alqorinfa/Fake_Store-API_Testing' },
-            { label: 'Fake Store API Docs', url: 'https://fakestoreapi.com/docs' }
-          ]
-        },
-        web: {
-          title: 'Website UI Testing — Saucedemo & Sepulsa',
-          tags: ['Selenium WebDriver', 'Java', 'Web UI Testing'],
-          img: './assets/web-report.png',
-          alt: 'Selenium WebDriver test results summary',
-          summary:
-            'Automated browser UI test suites built with Selenium WebDriver to verify core user journeys and interface reliability.',
-          points: [
-            'Saucedemo: Tested login validation, product listing, cart state, and checkout flows.',
-            'Sepulsa.com: Automated UI checks for digital product purchase flows and form validation.'
-          ],
-          links: [
-            { label: 'Saucedemo Repo', url: 'https://github.com/alqorinfa/Saucedemo-Web_UI_Testing' },
-            { label: 'Sepulsa Repo', url: 'https://github.com/alqorinfa/sepulsa-Web_UI_Testing' }
-          ]
-        },
-        docs: {
-          title: 'Test Scenarios & Qase.io Reports',
-          tags: ['Testing Documentation', 'Qase.io', 'Google Sheets'],
+        alterra: {
+          title: 'Alterra Academy — QA Training Assignments',
+          tags: ['Qase.io', 'Postman', 'REST Assured', 'Selenium WebDriver'],
           img: './assets/qase-report.png',
           alt: 'Qase.io test run report showing passed test cases',
           summary:
-            'Step-by-step test scenarios, test cases, and execution reports managed in Google Sheets and Qase.io.',
-          points: [
-            'Ojek Online features (Gojek reference): 3 test scenarios and 19 test cases covering Login, Select Services, and Payment Method.',
-            'GitHub features: 3 test scenarios and 23 test cases covering Register, Login, and Create Repository.',
-            'Demo Open Source POS: Executed and exported Qase.io test run report.'
+            'Collection of Quality Engineer trainee assignments completed during MSIB Batch 6 at Alterra Academy, covering manual test design, API testing, and web UI automation.',
+          sections: [
+            {
+              heading: 'Test Scenarios & Qase.io Reports',
+              text: 'Authored step-by-step test cases and exported Qase.io run reports for Ojek Online features (3 scenarios, 19 test cases), GitHub features (3 scenarios, 23 test cases), and Demo Open Source POS.'
+            },
+            {
+              heading: 'API Testing (Postman & REST Assured)',
+              text: 'Built REST API test suites for JSONPlaceholder and Fake Store APIs to verify CRUD endpoints, status codes, and response payloads.'
+            },
+            {
+              heading: 'Website UI Testing (Selenium WebDriver)',
+              text: 'Automated browser UI tests in Java for Saucedemo (login, cart, checkout) and Sepulsa.com purchase flows.'
+            }
           ],
           links: [
             { label: 'Ojek Online Sheet', url: 'https://docs.google.com/spreadsheets/d/1OFB6nk3ArovmQEspO62PQtmGOVO36ymm5yt4-YTgDO0/edit#gid=0' },
             { label: 'Ojek Online Report', url: 'https://drive.google.com/file/d/1pt0-cXXmHlYRNzw9zf_-Fn3-LGCFPP_b/view?usp=sharing' },
             { label: 'GitHub Features Sheet', url: 'https://docs.google.com/spreadsheets/d/10AlQZTQDwcCBHZdp2eYZ8TuUF17q5j-4D2zppE92vHg/edit#gid=0' },
             { label: 'GitHub Features Report', url: 'https://drive.google.com/file/d/11NDEjmnB0MJrXnyWre38aPG13eMg19v3/view' },
-            { label: 'POS Run Report', url: 'https://drive.google.com/file/d/1KMSRIBoMq1YmzcOPTTBTCNAC6RKtQfgm/view' }
+            { label: 'POS Run Report', url: 'https://drive.google.com/file/d/1KMSRIBoMq1YmzcOPTTBTCNAC6RKtQfgm/view' },
+            { label: 'JSONPlaceholder API Repo', url: 'https://github.com/alqorinfa/JSON_Place_Holder-API_Testing' },
+            { label: 'Fake Store API Repo', url: 'https://github.com/alqorinfa/Fake_Store-API_Testing' },
+            { label: 'Saucedemo UI Repo', url: 'https://github.com/alqorinfa/Saucedemo-Web_UI_Testing' },
+            { label: 'Sepulsa UI Repo', url: 'https://github.com/alqorinfa/sepulsa-Web_UI_Testing' }
           ]
         }
       };
@@ -610,9 +567,15 @@
       const projTags = document.getElementById('proj-modal-tags');
       const projImg = document.getElementById('proj-modal-img');
       const projSummary = document.getElementById('proj-modal-summary');
-      const projList = document.getElementById('proj-modal-list');
+      const projSections = document.getElementById('proj-modal-sections');
       const projLinks = document.getElementById('proj-modal-links');
       const projClose = document.getElementById('proj-modal-close');
+
+      projImg.addEventListener('click', () => {
+        lightboxImg.src = projImg.src;
+        lightboxImg.alt = projImg.alt;
+        lightbox.showModal();
+      });
 
       document.querySelectorAll('.work-trigger').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -631,11 +594,16 @@
           projImg.src = data.img;
           projImg.alt = data.alt;
           projSummary.textContent = data.summary;
-          projList.replaceChildren(
-            ...data.points.map((pt) => {
-              const li = document.createElement('li');
-              li.textContent = pt;
-              return li;
+          projSections.replaceChildren(
+            ...data.sections.map((sec) => {
+              const wrap = document.createElement('div');
+              wrap.className = 'proj-modal-section';
+              const h4 = document.createElement('h4');
+              h4.textContent = sec.heading;
+              const p = document.createElement('p');
+              p.textContent = sec.text;
+              wrap.append(h4, p);
+              return wrap;
             })
           );
           projLinks.replaceChildren(
