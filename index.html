@@ -3,10 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Karin's Portfolio</title>
+    <title>Karin's Portfolio — Fadillah Al-Qorin</title>
     <meta
       name="description"
-      content="Portfolio of Fadillah Al-Qorin, Quality Assurance Analyst."
+      content="QA Portfolio of Fadillah Al-Qorin (Karin) — manual, regression, API, web, and mobile testing projects."
+    />
+    <meta property="og:title" content="Karin's Portfolio — Fadillah Al-Qorin" />
+    <meta
+      property="og:description"
+      content="Quality Assurance Analyst specializing in manual, regression, API, web, and mobile testing."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d28d9'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='700' font-size='18'%3EK%3C/text%3E%3C/svg%3E"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,6 +34,7 @@
         <nav class="nav" aria-label="Primary navigation">
           <a href="#projects">Projects</a>
           <a href="#about">About</a>
+          <a href="#achievements">Achievements</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -31,7 +43,7 @@
     <main class="wrap">
       <section id="top" class="intro" tabindex="-1">
         <h1>Fadillah Al-Qorin</h1>
-        <p class="intro-sub">Quality Assurance Analyst</p>
+        <p class="intro-sub">Quality Assurance Analyst · Pekanbaru, Indonesia</p>
         <p class="intro-text">
           Currently working as a Data Administrator &amp; Quality Assurance for a
           Singapore project at Nextera Technology, where I evaluate AI-assisted
@@ -63,7 +75,10 @@
       </section>
 
       <section id="projects" class="section" tabindex="-1">
-        <h2 class="section-title">QA Projects</h2>
+        <div class="section-head-row">
+          <h2 class="section-title">QA Projects</h2>
+          <span class="section-note">Click any title for details</span>
+        </div>
         <div class="work-grid">
           <article class="work-item">
             <img
@@ -72,7 +87,9 @@
               alt="BlueHarvest App Capstone Project slide"
               loading="lazy"
             />
-            <h3>Capstone Project — BlueHarvest App</h3>
+            <button class="work-trigger" type="button" data-project="blueharvest">
+              Capstone Project — BlueHarvest App
+            </button>
             <p>
               Team QA project covering API, web, and mobile testing along with
               test plans and bug documentation.
@@ -100,10 +117,12 @@
               alt="Mini Project Quality Engineer cover"
               loading="lazy"
             />
-            <h3>Mini Project — End-to-End QA</h3>
+            <button class="work-trigger" type="button" data-project="mini">
+              Mini Project — End-to-End QA
+            </button>
             <p>
-              Individual 2-week sprint building automated and manual test
-              coverage for web, mobile, and API flows.
+              Solo 2-week sprint covering API (90% pass), web (87% pass), and
+              mobile test execution and documentation.
             </p>
             <div class="work-meta">
               <a
@@ -134,10 +153,12 @@
               alt="Serenity API test report showing test outcomes"
               loading="lazy"
             />
-            <h3>API Testing — JSONPlaceholder &amp; Fake Store</h3>
+            <button class="work-trigger" type="button" data-project="api">
+              API Testing — JSONPlaceholder &amp; Fake Store
+            </button>
             <p>
-              REST API test collections and automated checks using Postman and
-              REST Assured.
+              Automated REST API suites validating status codes, payloads, and
+              endpoint behavior with Postman and REST Assured.
             </p>
             <div class="work-meta">
               <a
@@ -162,17 +183,25 @@
               alt="Selenium WebDriver test results summary"
               loading="lazy"
             />
-            <h3>Website UI Testing — Saucedemo</h3>
+            <button class="work-trigger" type="button" data-project="web">
+              Website UI Testing — Saucedemo &amp; Sepulsa
+            </button>
             <p>
-              Automated browser UI tests built with Selenium WebDriver and Java
-              for login and checkout flows.
+              Automated browser UI tests in Selenium WebDriver (Java) covering
+              authentication, cart state, and user flows.
             </p>
             <div class="work-meta">
               <a
                 href="https://github.com/alqorinfa/Saucedemo-Web_UI_Testing"
                 target="_blank"
                 rel="noopener noreferrer"
-                >GitHub</a
+                >Saucedemo</a
+              >
+              <a
+                href="https://github.com/alqorinfa/sepulsa-Web_UI_Testing"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Sepulsa</a
               >
             </div>
           </article>
@@ -184,10 +213,12 @@
               alt="Qase.io test run report showing passed test cases"
               loading="lazy"
             />
-            <h3>Test Scenarios &amp; Qase.io Reports</h3>
+            <button class="work-trigger" type="button" data-project="docs">
+              Test Scenarios &amp; Qase.io Reports
+            </button>
             <p>
-              Detailed test scenarios, test cases, and execution reports for
-              ojek online and POS web features.
+              Detailed test scenarios, step-by-step test cases, and Qase.io run
+              reports for ojek online, GitHub, and POS web flows.
             </p>
             <div class="work-meta">
               <a
@@ -208,11 +239,14 @@
       </section>
 
       <section id="about" class="section" tabindex="-1">
-        <h2 class="section-title">Background &amp; Tools</h2>
+        <div class="section-head-row">
+          <h2 class="section-title">Background &amp; Tools</h2>
+          <span class="section-note">Click any role to expand</span>
+        </div>
         <div class="about-grid">
           <ul class="about-list">
             <li>
-              <details class="about-item">
+              <details class="about-item" open>
                 <summary>
                   <div>
                     <div class="about-role">Data Administrator &amp; Quality Assurance</div>
@@ -387,10 +421,26 @@
       </div>
     </dialog>
 
+    <dialog class="proj-modal" id="proj-modal" aria-labelledby="proj-modal-title">
+      <div class="proj-modal-body">
+        <div class="proj-modal-top">
+          <h3 id="proj-modal-title"></h3>
+          <button class="proj-modal-close" type="button" id="proj-modal-close">
+            Close
+          </button>
+        </div>
+        <div class="proj-modal-tags" id="proj-modal-tags"></div>
+        <img class="proj-modal-img" id="proj-modal-img" src="" alt="" />
+        <p class="proj-modal-summary" id="proj-modal-summary"></p>
+        <ul class="proj-modal-list" id="proj-modal-list"></ul>
+        <div class="proj-modal-links" id="proj-modal-links"></div>
+      </div>
+    </dialog>
+
     <script type="module">
       document.getElementById('year').textContent = new Date().getFullYear();
 
-      // Native dialog lightbox for project screenshots
+      // Screenshot Lightbox
       const lightbox = document.getElementById('lightbox');
       const lightboxImg = document.getElementById('lightbox-img');
       const lightboxClose = document.getElementById('lightbox-close');
@@ -408,6 +458,153 @@
         if (e.target === lightbox) lightbox.close();
       });
 
+      // Notion-style Project Details Modal
+      const PROJECTS = {
+        blueharvest: {
+          title: 'Capstone Project — BlueHarvest App',
+          tags: ['API Testing', 'Web Testing', 'Mobile Testing', 'Testing Documentation'],
+          img: './assets/blueharvest.png',
+          alt: 'BlueHarvest App Capstone Project slide',
+          summary:
+            'Cross-functional MSIB capstone project where my QA team tested the BlueHarvest API, web portal, and mobile application end to end.',
+          points: [
+            'Designed and executed test scenarios and test cases across API, web, and mobile platforms.',
+            'Tracked testing tasks and defect lifecycle within an agile team using Jira.',
+            'Compiled test execution evidence and final QA presentation for stakeholders.'
+          ],
+          links: [
+            { label: 'GitHub Repository', url: 'https://github.com/blueharvest-alterra/Quality-Engginer' },
+            { label: 'Presentation File', url: 'https://drive.google.com/file/d/1zVMqDRamIqa9ylzTgxJffL-XiHeFwixt/view?usp=sharing' }
+          ]
+        },
+        mini: {
+          title: 'Mini Project — End-to-End QA',
+          tags: ['API Testing', 'Web Testing', 'Mobile Testing'],
+          img: './assets/mini-project.png',
+          alt: 'Mini Project Quality Engineer cover',
+          summary:
+            'Individual 2-week sprint project building an end-to-end automated and manual testing suite across API, web, and mobile applications.',
+          points: [
+            'API Testing: 90% success rate (28 test cases passed, 3 failed on invalid email registration, invalid email login, and order creation without quantity).',
+            'Web Testing: 87% success rate (10 test cases passed, 2 failed on create book and edit book with invalid year).',
+            'Mobile Testing: Executed Android flow verification and documented test cases in Google Sheets.'
+          ],
+          links: [
+            { label: 'GitHub Repository', url: 'https://github.com/alqorinfa/mini-project-fadillah' },
+            { label: 'API Test Cases', url: 'https://docs.google.com/spreadsheets/d/14jPXglZ3d8fwDOpTqhwGptSwiiM9Pqxx/edit?usp=sharing' },
+            { label: 'Web Test Cases', url: 'https://docs.google.com/spreadsheets/d/1rT61QMC8Hp3xE28PbI-e5iCnSOrp-O3j/edit?usp=sharing' },
+            { label: 'Mobile Test Cases', url: 'https://docs.google.com/spreadsheets/d/13sEfaAgKOUZm8qBS7MtOEfihh6Tf_TCC/edit?usp=sharing' },
+            { label: 'Documentation', url: 'https://drive.google.com/file/d/1q-oOpuxr4vizzulN8u6a5ajX7mHLXjma/view?usp=sharing' }
+          ]
+        },
+        api: {
+          title: 'API Testing — JSONPlaceholder & Fake Store',
+          tags: ['Postman', 'REST Assured', 'API Testing'],
+          img: './assets/api-report.png',
+          alt: 'Serenity API test report showing test outcomes',
+          summary:
+            'Automated REST API test suites verifying response status codes, payload schemas, and positive/negative request flows.',
+          points: [
+            'JSONPlaceholder API: Validated CRUD endpoints and generated Serenity test reports.',
+            'Fake Store API: Verified product, cart, and authentication endpoints against API documentation.'
+          ],
+          links: [
+            { label: 'JSONPlaceholder Repo', url: 'https://github.com/alqorinfa/JSON_Place_Holder-API_Testing' },
+            { label: 'Fake Store Repo', url: 'https://github.com/alqorinfa/Fake_Store-API_Testing' },
+            { label: 'Fake Store API Docs', url: 'https://fakestoreapi.com/docs' }
+          ]
+        },
+        web: {
+          title: 'Website UI Testing — Saucedemo & Sepulsa',
+          tags: ['Selenium WebDriver', 'Java', 'Web UI Testing'],
+          img: './assets/web-report.png',
+          alt: 'Selenium WebDriver test results summary',
+          summary:
+            'Automated browser UI test suites built with Selenium WebDriver to verify core user journeys and interface reliability.',
+          points: [
+            'Saucedemo: Tested login validation, product listing, cart state, and checkout flows.',
+            'Sepulsa.com: Automated UI checks for digital product purchase flows and form validation.'
+          ],
+          links: [
+            { label: 'Saucedemo Repo', url: 'https://github.com/alqorinfa/Saucedemo-Web_UI_Testing' },
+            { label: 'Sepulsa Repo', url: 'https://github.com/alqorinfa/sepulsa-Web_UI_Testing' }
+          ]
+        },
+        docs: {
+          title: 'Test Scenarios & Qase.io Reports',
+          tags: ['Testing Documentation', 'Qase.io', 'Google Sheets'],
+          img: './assets/qase-report.png',
+          alt: 'Qase.io test run report showing passed test cases',
+          summary:
+            'Step-by-step test scenarios, test cases, and execution reports managed in Google Sheets and Qase.io.',
+          points: [
+            'Ojek Online features (Gojek reference): 3 test scenarios and 19 test cases covering Login, Select Services, and Payment Method.',
+            'GitHub features: 3 test scenarios and 23 test cases covering Register, Login, and Create Repository.',
+            'Demo Open Source POS: Executed and exported Qase.io test run report.'
+          ],
+          links: [
+            { label: 'Ojek Online Sheet', url: 'https://docs.google.com/spreadsheets/d/1OFB6nk3ArovmQEspO62PQtmGOVO36ymm5yt4-YTgDO0/edit#gid=0' },
+            { label: 'Ojek Online Report', url: 'https://drive.google.com/file/d/1pt0-cXXmHlYRNzw9zf_-Fn3-LGCFPP_b/view?usp=sharing' },
+            { label: 'GitHub Features Sheet', url: 'https://docs.google.com/spreadsheets/d/10AlQZTQDwcCBHZdp2eYZ8TuUF17q5j-4D2zppE92vHg/edit#gid=0' },
+            { label: 'GitHub Features Report', url: 'https://drive.google.com/file/d/11NDEjmnB0MJrXnyWre38aPG13eMg19v3/view' },
+            { label: 'POS Run Report', url: 'https://drive.google.com/file/d/1KMSRIBoMq1YmzcOPTTBTCNAC6RKtQfgm/view' }
+          ]
+        }
+      };
+
+      const projModal = document.getElementById('proj-modal');
+      const projTitle = document.getElementById('proj-modal-title');
+      const projTags = document.getElementById('proj-modal-tags');
+      const projImg = document.getElementById('proj-modal-img');
+      const projSummary = document.getElementById('proj-modal-summary');
+      const projList = document.getElementById('proj-modal-list');
+      const projLinks = document.getElementById('proj-modal-links');
+      const projClose = document.getElementById('proj-modal-close');
+
+      document.querySelectorAll('.work-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const data = PROJECTS[btn.dataset.project];
+          if (!data) return;
+
+          projTitle.textContent = data.title;
+          projTags.replaceChildren(
+            ...data.tags.map((tag) => {
+              const span = document.createElement('span');
+              span.className = 'proj-modal-tag';
+              span.textContent = tag;
+              return span;
+            })
+          );
+          projImg.src = data.img;
+          projImg.alt = data.alt;
+          projSummary.textContent = data.summary;
+          projList.replaceChildren(
+            ...data.points.map((pt) => {
+              const li = document.createElement('li');
+              li.textContent = pt;
+              return li;
+            })
+          );
+          projLinks.replaceChildren(
+            ...data.links.map((item) => {
+              const a = document.createElement('a');
+              a.href = item.url;
+              a.target = '_blank';
+              a.rel = 'noopener noreferrer';
+              a.textContent = item.label;
+              return a;
+            })
+          );
+          projModal.showModal();
+        });
+      });
+
+      projClose.addEventListener('click', () => projModal.close());
+      projModal.addEventListener('click', (e) => {
+        if (e.target === projModal) projModal.close();
+      });
+
+      // Scrollspy
       const navLinks = document.querySelectorAll('.nav a');
       const sections = document.querySelectorAll('main section');
 
