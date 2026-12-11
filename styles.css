@@ -187,6 +187,16 @@ a:focus-visible {
 .work-item {
   display: flex;
   flex-direction: column;
+  padding: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.work-item:hover {
+  border-color: var(--purple);
+  background: var(--lavender);
 }
 
 .work-thumb {
@@ -201,6 +211,10 @@ a:focus-visible {
   margin-block-end: 0.75rem;
   cursor: zoom-in;
   transition: border-color 0.15s ease;
+}
+
+.work-thumb--featured {
+  object-position: top left;
 }
 
 .work-thumb:hover {
@@ -261,6 +275,47 @@ a:focus-visible {
   text-decoration: underline;
 }
 
+.training-subhead {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.training-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.training-card:hover {
+  border-color: var(--purple);
+  background: var(--lavender);
+}
+
+.training-card-main {
+  flex: 1 1 320px;
+}
+
+.training-card-main .work-trigger {
+  margin-block-end: 0.25rem;
+}
+
+.training-card-main p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
 /* About & Background */
 .about-grid {
   display: grid;
@@ -293,6 +348,15 @@ a:focus-visible {
   align-items: baseline;
   justify-content: space-between;
   gap: 0.75rem;
+  padding: 0.25rem 0.45rem;
+  margin: -0.25rem -0.45rem;
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.about-item summary:hover {
+  background: var(--lavender);
+}
 }
 
 .about-item summary::-webkit-details-marker {
