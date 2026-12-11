@@ -82,6 +82,31 @@
           <article class="work-item">
             <img
               class="work-thumb"
+              src="./assets/ai-eval-summary.png"
+              alt="AI Assistant QA Evaluation Summary Dashboard"
+              loading="lazy"
+            />
+            <button class="work-trigger" type="button" data-project="ai-eval">
+              AI Travel Assistant — Quality Evaluation &amp; Test Matrix
+            </button>
+            <p>
+              Evaluated 1,000+ conversational and location-aware AI scenarios
+              across 24 categories, establishing Pass/Partial Pass/Fail rubrics
+              and AI-assisted retesting workflows.
+            </p>
+            <div class="work-meta">
+              <a
+                href="https://docs.google.com/spreadsheets/d/1w7YxO6jC00NhQFmIxUF-gmdnnkBU5D9CWaYb8y4yOGk/edit?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Evaluation Matrix</a
+              >
+            </div>
+          </article>
+
+          <article class="work-item">
+            <img
+              class="work-thumb"
               src="./assets/blueharvest.png"
               alt="BlueHarvest App Capstone Project slide"
               loading="lazy"
@@ -345,12 +370,14 @@
             <h3>Testing &amp; Automation</h3>
             <p>
               Manual &amp; Regression Testing, API Testing, Data &amp;
-              Localization Audit, Selenium WebDriver/IDE, Appium, Postman, REST
-              Assured, Applitools.
+              Localization Audit, AI/LLM Evaluation, Prompt &amp; Edge-Case
+              Testing, Android ADB, Selenium WebDriver/IDE, Appium, Postman,
+              REST Assured, Applitools.
             </p>
             <h3>Tracking &amp; Code</h3>
             <p>
-              Jira, Qase.io, Google Sheets, Git/GitHub, Java, C++, HTML, CSS.
+              Jira, Qase.io, Google Sheets, Git/GitHub, Python (AI-assisted
+              scripting), Java, C++, HTML, CSS.
             </p>
             <h3>Languages</h3>
             <p>Indonesian (Native), English (Working Proficiency).</p>
@@ -363,6 +390,20 @@
       <section id="achievements" class="section" tabindex="-1">
         <h2 class="section-title">Achievements &amp; Publications</h2>
         <ul class="ach-list">
+          <li class="ach-item">
+            <strong>Quality Assurance Academy — TELUS Digital (2026)</strong>
+            <span>
+              Completed coursework in quality assurance methodologies and
+              evaluation workflows.
+            </span>
+          </li>
+          <li class="ach-item">
+            <strong>Journal of Artificial Intelligence and Digital Business (2025)</strong>
+            <span>
+              Co-authored published research paper: “Evaluasi Fungsi, Kinerja
+              dan Pengalaman Pengguna Web E-Commerce Weverse Shop”.
+            </span>
+          </li>
           <li class="ach-item">
             <strong>PPK Ormawa — SINTA 3 Journal Author</strong>
             <span>
@@ -454,6 +495,30 @@
 
       // Notion-style Project Details Modal
       const PROJECTS = {
+        'ai-eval': {
+          title: 'AI Travel Assistant — Quality Evaluation & Test Matrix',
+          tags: [
+            'AI Quality Evaluation',
+            'Test Case Design',
+            'Multi-Turn & GPS',
+            'Regression & Retest'
+          ],
+          img: './assets/ai-eval-summary.png',
+          alt: 'AI Assistant QA Evaluation Summary Dashboard',
+          summary:
+            'Quality evaluation and regression testing for a location-aware AI travel assistant, focusing on answer accuracy, multi-turn conversation memory, GPS distance constraints, and guardrail handling.',
+          points: [
+            'Designed evaluation rubrics across 1,000+ prompts and 24 categories, verifying Pass, Partial Pass, and Fail outcomes through human QA audit.',
+            'Tested edge cases including multi-turn context retention, GPS radius accuracy, closed/outdated places, and prompt injection resilience.',
+            'Streamlined repetitive retesting and result logging using AI-assisted Python scripts to speed up defect reporting for developers.'
+          ],
+          links: [
+            {
+              label: 'Sample Evaluation Matrix (Google Sheets)',
+              url: 'https://docs.google.com/spreadsheets/d/1w7YxO6jC00NhQFmIxUF-gmdnnkBU5D9CWaYb8y4yOGk/edit?usp=sharing'
+            }
+          ]
+        },
         blueharvest: {
           title: 'Capstone Project — BlueHarvest App',
           tags: ['API Testing', 'Web Testing', 'Mobile Testing', 'Testing Documentation'],
