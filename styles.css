@@ -191,6 +191,7 @@ a:focus-visible {
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--bg);
+  cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
@@ -209,7 +210,6 @@ a:focus-visible {
   border: 1px solid var(--border);
   background: var(--lavender);
   margin-block-end: 0.75rem;
-  cursor: zoom-in;
   transition: border-color 0.15s ease;
 }
 
@@ -294,6 +294,7 @@ a:focus-visible {
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--bg);
+  cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 

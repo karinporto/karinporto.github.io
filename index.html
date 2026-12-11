@@ -46,11 +46,11 @@
         <p class="intro-sub">Quality Assurance Analyst · Pekanbaru, Indonesia</p>
         <p class="intro-text">
           I’m currently a Data Administrator &amp; Quality Assurance at Nextera
-          Technology (Singapore project), evaluating AI-assisted test cases and
-          running manual and regression tests across web portals and mobile
-          apps. Before this, I interned as a Software QA at Telkom CorpU and
-          trained as a Quality Engineer at Alterra Academy, working with
-          Selenium, Appium, Postman, and REST Assured. I also hold a Digital
+          Technology (Singapore project), where I evaluate 1,000+ AI assistant
+          test scenarios, run manual and regression testing across web portals
+          and mobile apps, and streamline retesting via API and Python scripts.
+          Before this, I interned as a Software QA at Telkom CorpU and trained
+          as a Quality Engineer at Alterra Academy. I also hold a Digital
           Business degree from UPI (GPA 3.90/4.00).
         </p>
         <div class="intro-links">
@@ -76,7 +76,7 @@
       <section id="projects" class="section" tabindex="-1">
         <h2 class="section-title">QA Projects</h2>
         <div class="work-grid">
-          <article class="work-item">
+          <article class="work-item" data-project="ai-eval">
             <img
               class="work-thumb work-thumb--featured"
               src="./assets/ai-travel-report.png"
@@ -101,7 +101,7 @@
             </div>
           </article>
 
-          <article class="work-item">
+          <article class="work-item" data-project="booking-qa">
             <img
               class="work-thumb work-thumb--featured"
               src="./assets/booking-qa-dashboard.png"
@@ -129,7 +129,7 @@
         </div>
 
         <h3 class="training-subhead">Earlier Training Projects</h3>
-        <article class="training-card">
+        <article class="training-card" data-project="training-2024">
           <div class="training-card-main">
             <button class="work-trigger" type="button" data-project="training-2024">
               Earlier QA Training Projects (2024)
@@ -365,18 +365,10 @@
     <script type="module">
       document.getElementById('year').textContent = new Date().getFullYear();
 
-      // Screenshot Lightbox
+      // Screenshot Lightbox (used when clicking image inside project modal)
       const lightbox = document.getElementById('lightbox');
       const lightboxImg = document.getElementById('lightbox-img');
       const lightboxClose = document.getElementById('lightbox-close');
-
-      document.querySelectorAll('.work-thumb').forEach((img) => {
-        img.addEventListener('click', () => {
-          lightboxImg.src = img.src;
-          lightboxImg.alt = img.alt;
-          lightbox.showModal();
-        });
-      });
 
       lightboxClose.addEventListener('click', () => lightbox.close());
       lightbox.addEventListener('click', (e) => {
@@ -510,9 +502,10 @@
         lightbox.showModal();
       });
 
-      document.querySelectorAll('.work-trigger').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const data = PROJECTS[btn.dataset.project];
+      document.querySelectorAll('article[data-project]').forEach((card) => {
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('a')) return;
+          const data = PROJECTS[card.dataset.project];
           if (!data) return;
 
           projTitle.textContent = data.title;
