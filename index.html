@@ -508,9 +508,10 @@
           summary:
             'Quality evaluation and regression testing for a location-aware AI travel assistant, focusing on answer accuracy, multi-turn conversation memory, GPS distance constraints, and guardrail handling.',
           points: [
-            'Designed evaluation rubrics across 1,000+ prompts and 24 categories, verifying Pass, Partial Pass, and Fail outcomes through human QA audit.',
-            'Tested edge cases including multi-turn context retention, GPS radius accuracy, closed/outdated places, and prompt injection resilience.',
-            'Streamlined repetitive retesting and result logging using AI-assisted Python scripts to speed up defect reporting for developers.'
+            '1. Test Scope & Edge Cases: Evaluated 1,000+ AI travel assistant questions across 24 categories, covering follow-up chat memory, nearby GPS accuracy, outdated venue details, and off-topic guardrails.',
+            '2. Workflow Optimization (4 Days to 1–2 Hours): Originally ran tests via Android ADB with manual screenshots and grading, taking ~4 days per cycle. Shifted to direct API testing with AI-assisted pre-grading, cutting full test runs down to 1–2 hours.',
+            '3. Client Alignment on Reporting: Coordinated with the client to update the reporting template—agreeing to log direct API responses instead of mobile UI screenshots in the evidence column.',
+            '4. Human Audit & Developer Sync: Manually reviewed flagged Pass, Partial Pass, and Fail results to ensure accuracy, then worked directly with developers to review error logs and verify bug fixes.'
           ],
           links: [
             {
